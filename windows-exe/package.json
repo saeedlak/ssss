@@ -1,0 +1,46 @@
+{
+  "name": "sherkat-payroll-desktop",
+  "version": "1.0.0",
+  "description": "نسخه دسکتاپ ویندوز سامانه جامع حقوق و دستمزد — شرکت",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build:exe": "electron-builder --win nsis portable"
+  },
+  "build": {
+    "appId": "ir.sherkat.payroll.app",
+    "productName": "Sherkat",
+    "directories": {
+      "output": "../release-windows"
+    },
+    "files": [
+      "main.cjs",
+      {
+        "from": "../dist",
+        "to": "dist",
+        "filter": [
+          "**/*",
+          "!windows-offline-app.html"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "artifactName": "Sherkat-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "شرکت"
+    }
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}

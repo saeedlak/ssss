@@ -1,0 +1,6 @@
+{
+  "name": "حسابداری حقوق و دستمزد",
+  "description": "سامانه جامع حسابداری حقوق و دستمزد: مدیریت مشخصات کارمندان، ثبت کارکرد ماهانه، وام و تنظیمات بیمه و مالیات، و گزارش‌دهی و صدور فیش حقوقی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
